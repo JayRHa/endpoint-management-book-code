@@ -1,67 +1,56 @@
-<!-- unified-readme:start -->
+<!-- jr-brand:start -->
 <div align="center">
-
-# Endpoint Management Book
-
-**Scripts and resources accompanying endpoint management book content.**
-
-Document. Teach. Reference.
-
-[![GitHub stars](https://img.shields.io/github/stars/JayRHa/EndpointManagementBook?style=for-the-badge&logo=github&color=f4c542)](https://github.com/JayRHa/EndpointManagementBook/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/JayRHa/EndpointManagementBook?style=for-the-badge&logo=github&color=4078c0)](https://github.com/JayRHa/EndpointManagementBook/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/JayRHa/EndpointManagementBook?style=for-the-badge&logo=github&color=d73a4a)](https://github.com/JayRHa/EndpointManagementBook/issues)
-[![Contributors](https://img.shields.io/github/contributors/JayRHa/EndpointManagementBook?style=for-the-badge&logo=github&color=28a745)](https://github.com/JayRHa/EndpointManagementBook/graphs/contributors)
-
-<p>
-  <a href="https://jannikreinhard.com/">Blog</a> ·
-  <a href="https://www.linkedin.com/in/jannik-r/">LinkedIn</a> ·
-  <a href="https://x.com/jannik_reinhard">X</a>
+  <a href="https://jannikreinhard.com/">
+    <img src="https://raw.githubusercontent.com/JayRHa/.github/main/assets/readme/learning.svg" alt="Jannik Reinhard — AI, Cloud and Endpoint Management" width="100%">
+  </a>
+  <h1>Endpoint Management Book</h1>
+  <p><strong>Scripts and resources accompanying endpoint management book content.</strong></p>
+  <p>
+  <a href="https://jannikreinhard.com/"><img src="https://img.shields.io/badge/Website-0A5FC0?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="Website"></a>
+  <a href="https://github.com/JayRHa"><img src="https://img.shields.io/badge/GitHub-081427?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://www.linkedin.com/in/jannik-r/"><img src="https://img.shields.io/badge/LinkedIn-0795FF?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/jannik_reinhard"><img src="https://img.shields.io/badge/X-081427?style=flat-square&amp;logo=x&amp;logoColor=white" alt="X"></a>
+  <a href="https://www.youtube.com/@ModernDevMgmt/featured"><img src="https://img.shields.io/badge/YouTube-0A5FC0?style=flat-square&amp;logo=youtube&amp;logoColor=white" alt="YouTube"></a>
 </p>
-
----
-
-`Community Content` | `PowerShell` | `Public` | `Maintained`
-
+  <p><sub>Book · Sample · Pattern · PowerShell · Practical by design</sub></p>
 </div>
+<!-- jr-brand:end -->
 
-## What is this?
+## About This Repository
 
-Endpoint Management Book contains learning, presentation, or documentation assets that support endpoint management and community knowledge sharing.
+This repository contains runnable examples for endpoint management, Microsoft Graph, automation, remediation and AI-assisted administration.
 
-## Project Context
+## Start Here
 
-- The repository is useful when preparing demos, talks, reference material, or reusable examples.
-- Content is organized so source material can be reviewed, reused, and shared consistently.
-- This repository is maintained as a practical project and reference asset.
+| Area | Examples |
+| --- | --- |
+| Microsoft Graph | Batch requests, report export and PowerShell examples |
+| Remediation | Temporary-file cleanup, Wi-Fi repair, inventory and toast notifications |
+| Automation | Send reports from an automation workflow |
+| AI Search | Create a data source for search-based scenarios |
+| Copilot | PowerShell and Python examples |
 
-## How It Works
+Clone the repository and open the folder that matches the topic you are working on:
 
-Source material is collected in the repository, organized into reusable sections, then rendered, presented, or referenced by readers and audiences.
-
-```mermaid
-flowchart LR
-    Source[Source material] --> Structure[Organized content]
-    Structure --> Review[Review and refine]
-    Review --> Output[Slides, docs, or examples]
-    Output --> Audience[Readers or audience]
-    Audience --> Feedback[Feedback]
-    Feedback --> Source
+```bash
+git clone https://github.com/JayRHa/EndpointManagementBook.git
+cd EndpointManagementBook
 ```
 
-## Quick Start
+Each example is intentionally independent. Review the required Microsoft Graph permissions and replace placeholder values before running it in your environment.
 
-1. Review the project context and workflow below.
-2. Clone the repository:
+## License
 
-   ```bash
-   git clone https://github.com/JayRHa/EndpointManagementBook.git
-   ```
+This project is available under the terms in [LICENSE](LICENSE).
 
-3. Continue with the setup, usage, or workflow sections below.
+<!-- jr-brand-footer:start -->
 
 ---
-<!-- unified-readme:end -->
 
-## Overview
+<div align="center">
+  <p><sub>Built and maintained by <a href="https://jannikreinhard.com/">Jannik Reinhard</a> · Microsoft MVP for Security and AI Platform.</sub></p>
+  <p><a href="https://www.buymeacoffee.com/jannikreinf">Support the open-source work</a></p>
+  <p><strong>Stay healthy, Cheers Jannik</strong></p>
+</div>
 
-This repository is part of Jannik Reinhard's GitHub portfolio. Project-specific documentation can be extended here.
+<!-- jr-brand-footer:end -->
