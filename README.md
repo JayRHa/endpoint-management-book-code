@@ -28,13 +28,15 @@ This repository contains runnable examples for endpoint management, Microsoft Gr
 
 ## Quickstart
 
+Install [the Python dependencies](requirements.txt) for Graph and AI Search in a virtual environment. The [Copilot listing](copilot/copilot.py) uses the historical `openai.ChatCompletion` interface and a 2023 preview endpoint. Treat it as a reference for the book. Its API is incompatible with current OpenAI clients. Check permissions and service versions before adapting any listing.
+
 | Area | Examples |
 | --- | --- |
-| Microsoft Graph | Batch requests, report export and PowerShell examples |
-| Remediation | Temporary-file cleanup, Wi-Fi repair, inventory and toast notifications |
-| Automation | Send reports from an automation workflow |
-| AI Search | Create a data source for search-based scenarios |
-| Copilot | PowerShell and Python examples |
+| [Microsoft Graph](graph/) | Batch requests, report export and PowerShell examples |
+| [Remediation](remediation/) | Temporary-file cleanup, Wi-Fi repair, inventory and toast notifications |
+| [Automation](automation/) | Send reports from an automation workflow |
+| [AI Search](aiSearch/) | Create a data source for search-based scenarios |
+| [Copilot](copilot/) | PowerShell and Python examples |
 
 Clone the repository and open the folder that matches the topic you are working on:
 
